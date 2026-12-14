@@ -1,0 +1,1 @@
+function d(o,s){const t=parseInt(o.slice(1),16),n=r=>{const i=s>0?255:0;return Math.round(r+(i-r)*Math.abs(s))},a=n(t>>16&255),c=n(t>>8&255),e=n(t&255);return`#${(a<<16|c<<8|e).toString(16).padStart(6,"0")}`}export{d as s};

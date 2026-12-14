@@ -1,0 +1,1 @@
+function u(n,r,e=!0){return{role:"button",tabIndex:e?0:-1,"aria-label":n,"aria-disabled":e?void 0:!0,style:{cursor:e?"pointer":"default"},onClick:e?r:void 0,onKeyDown:e?t=>{(t.key==="Enter"||t.key===" ")&&(t.preventDefault(),r())}:void 0}}export{u as p};
