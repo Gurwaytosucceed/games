@@ -1,0 +1,1 @@
+import{r as n,j as c}from"./games-C1lyuzxc.js";import{c as u,u as i}from"./react-three-fiber.esm-C4lTo4bL.js";function f({children:t,...s}){const r=n.useRef(),{camera:o,size:e}=u(),a=e.width/Math.max(1,e.height)<.9?1.8:1;return i(()=>{r.current&&r.current.quaternion.copy(o.quaternion)}),c.jsx("group",{ref:r,scale:a,...s,children:t})}export{f as F};
